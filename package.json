@@ -1,0 +1,33 @@
+{
+  "name": "storevigil",
+  "version": "0.2.0",
+  "private": true,
+  "description": "24/7 Automated E-Commerce Checkout, Cart, Mobile & Ad Pixel Watchdog SaaS",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "audit": "tsx scripts/audit-cli.ts",
+    "audit:batch": "tsx scripts/batch-audit.ts",
+    "worker": "tsx src/worker/scheduler.ts",
+    "waitlist": "tsx scripts/waitlist-export.ts",
+    "verify:security": "tsx scripts/verify-security.ts"
+  },
+  "dependencies": {
+    "lucide-react": "^0.511.0",
+    "next": "^15.3.2",
+    "playwright": "^1.52.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.7",
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.4",
+    "@types/react-dom": "^19.1.4",
+    "tailwindcss": "^4.1.7",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}

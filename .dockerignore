@@ -1,0 +1,14 @@
+node_modules
+.next
+data
+docs
+.env
+.env.*
+!.env.example
+.git
+.gitignore
+npm-debug.log*
+*.md
+sample-stores.txt
+target-stores.txt
+tsconfig.tsbuildinfo

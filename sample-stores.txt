@@ -1,0 +1,3 @@
+# StoreVigil Batch Audit — Sample Store List (one URL per line)
+https://allbirds.com
+https://gymshark.com
